@@ -35,7 +35,7 @@ export default async (
 	const inputOptions = {
 		input: '',
 		plugins: [
-			nodeResolve({ ...options.resolveOptions }),
+			nodeResolve({ preferBuiltins: false, ...options.resolveOptions }),
 			postcss({ ...options.postcssOptions }),
 			svg(),
 			commonjs({ ...options.commonjsOptions }),
